@@ -1,61 +1,43 @@
-# Olá, eu sou José Alberto 👋
+# José Alberto Viana da Silva
 
-**Full Stack Developer** | TypeScript · Node.js · React · React Native · Java (Spring Boot)
-
-Desenvolvedor com mais de 5 anos de experiência construindo aplicações web e mobile para insurtech, edtech, fintech e setor público. Graduando em Ciência da Computação pela UFCG, com artigo científico publicado e gosto por arquitetura de software bem feita.
-
-📍 Campina Grande, PB — Brasil
+**Desenvolvedor Full Stack** · TypeScript, React, Next.js, Node.js, NestJS e Go  
+Campina Grande, PB · Remoto
 
 ---
 
-## 🚀 Sobre mim
+### Sobre
 
-- 🌱 Sempre estudando boas práticas: **SOLID, Clean Code, Design Patterns, arquitetura em camadas**
-- 🎓 Bacharelando em Ciência da Computação — UFCG (2020 – 2025)
-- 📄 Coautor do artigo *"Interpretação de Especificações e Geração de Código por LLMs: Uma Avaliação Experimental"*
-- 🏆 Medalhista de bronze na OBMEP e na Olimpíada Paraibana de Informática · 1º lugar no Troperios Hack
-- 💬 Pergunte-me sobre React, Node.js, Spring Boot ou visão computacional com OpenCV
+Desenvolvedor Full Stack com 5 anos de experiência em aplicações web, APIs e mobile. Atualmente na **AURA Kairos EMET**, atuo no desenvolvimento de APIs e workers em **Go** e **Node.js**, na padronização de microsserviços em arquitetura hexagonal (PostgreSQL RLS, RBAC, Outbox/Inbox e testes de contrato OpenAPI) e na stack de observabilidade com **OpenTelemetry, Prometheus, Grafana, Loki e Tempo**, além de interfaces em **Next.js** e **React**.
 
----
+Ao longo dos últimos anos, participei de sistemas em produção envolvendo **Open Insurance**, pagamentos **TEF (SiTef)** em 100 a 200 lojas, automação de contratos com workflows encadeados em Python, comércio exterior (**SISCOMEX**), modernização de sistemas legados e plataformas em monorepo Nx usadas por clientes como Friboi e Serasa.
 
-## 🛠️ Stack principal
-
-**Linguagens**
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-
-**Frontend**
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React Native](https://img.shields.io/badge/-React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Backend**
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Nest.js](https://img.shields.io/badge/-Nest.js-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-
-**Banco de Dados**
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-**DevOps & Cloud**
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![GCP](https://img.shields.io/badge/-Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+Graduando em Ciência da Computação na **UFCG** (previsão: jul/2027), autor do sistema **FatigueVision** (TCC sobre monitoramento de fadiga em programadores via visão computacional, Next.js, NestJS, Python/OpenCV e sandbox Docker) e coautor de artigo científico sobre interpretação de especificações e geração de código por LLMs (UFCG, 2024).
 
 ---
 
-## 📫 Contato
+### Stack Principal
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/jose-alberto-viana)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:jose.alberto.silva@ccc.ufcg.edu.br)
+| Área | Tecnologias |
+|---|---|
+| **Front-end & Mobile** | TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, Vue.js, React Native, Expo, WebSockets |
+| **Back-end & APIs** | Node.js, NestJS, Express, Go, Python, Java (Spring Boot), APIs REST, Prisma, Sequelize, Redis, BullMQ |
+| **Bancos de Dados** | PostgreSQL (RLS), MySQL (stored procedures), MongoDB, SQLite, RealmDB |
+| **Infra, Observabilidade & Qualidade** | Docker, Docker Compose, GCP, Caddy, Linux/systemd, CI/CD, OpenTelemetry, Prometheus, Grafana, Loki, Tempo, Alertmanager, Jest, Cypress, Nx |
+
+---
+
+### Repositórios em Destaque
+
+- **[perception_project](https://github.com/albertosilv/perception_project)** — Pipeline de percepção computacional em Python (OpenCV e dlib) para detecção facial e landmarks.
+- **[Agenda-Serverless](https://github.com/albertosilv/Agenda-Serverless)** — Aplicação serverless em TypeScript com Serverless Framework e AWS Lambda.
+- **[VeredictChain](https://github.com/albertosilv/VeredictChain)** — Smart contract em Solidity e arquitetura Web3 implantada em rede de testes.
+- **[vtex-project](https://github.com/albertosilv/vtex-project)** — Aplicação VTEX IO (TypeScript/React) integrada ao Master Data V1.
+- **[InvoiceProject-front](https://github.com/albertosilv/InvoiceProject-front)** & **[InvoiceProject-back](https://github.com/albertosilv/InvoiceProject-back)** — Sistema full stack de gerenciamento de notas fiscais (React/TypeScript + Java/Spring Boot).
+- **[al-carbon-calc-server](https://github.com/albertosilv/al-carbon-calc-server)** — API REST em Java, Spring Boot e MongoDB para calculadora de carbono.
+
+---
+
+### Contato
+
+- **LinkedIn:** [linkedin.com/in/jose-alberto-viana](https://www.linkedin.com/in/jose-alberto-viana/)
+- **E-mail:** [alberto.silva5456@gmail.com](mailto:alberto.silva5456@gmail.com)
